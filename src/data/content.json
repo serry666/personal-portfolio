@@ -1,0 +1,747 @@
+{
+  "profile": {
+    "name": "符善玮",
+    "nameEn": "FU SHANWEI",
+    "role": "产品经理",
+    "roleEn": "PRODUCT MANAGER",
+    "tagline": "把复杂业务，翻译成用户愿意用的产品",
+    "heroLede": "从需求洞察到上线复盘，把复杂的业务变成好用的产品。",
+    "heroLedeStrong": "传统产品 · AI 产品 · B / C 端 · 产品运营",
+    "intro": "我是符善玮，四川农业大学电子商务专业本科在读，已获推免资格，即将在华中科技大学攻读卫生信息管理硕士。大学期间以项目负责人身份做过 5 个从 0 到 1 的项目：一部分围绕 AI，练的是把技术变成可用产品的工程与商业化判断；另一部分是调研与营销策划、实证与数据分析，练的是市场洞察、数据处理与品牌表达。",
+    "intro2": "我习惯先把模糊的问题拆成可验证的假设，再用原型、数据和一次次用户对话，把它收敛成一个真正跑得起来的产品。相信好的产品不是把模型摆在用户面前，而是把技术藏起来。",
+    "location": "成都 · 中国",
+    "status": "2027 届 · 可实习 6 个月 · 一周内到岗",
+    "email": "fushanwei2026@163.com",
+    "phone": "13795684708",
+    "wechat": "13795684708",
+    "resume": "/resume.pdf",
+    "heroMeta": {
+      "currently": "华中科技大学 · 卫生信息管理 硕士（研 0）",
+      "previously": "成都奥胖享测科技 · 产品实习生"
+    },
+    "heroPhoto": {
+      "src": "/assets/hero-photo-2027.jpg",
+      "caption": "FU SHANWEI — 2026"
+    },
+    "heroPhotos": [
+      {
+        "src": "/assets/hero-photo-2027.jpg",
+        "alt": "厦门海边",
+        "label": "XIAMEN — 2026"
+      },
+      {
+        "src": "/assets/deck-1.jpg",
+        "alt": "咖啡馆",
+        "label": "CAFE — 2026"
+      },
+      {
+        "src": "/assets/deck-2.jpg",
+        "alt": "咖啡馆窗边",
+        "label": "CAFE II — 2026"
+      },
+      {
+        "src": "/assets/deck-3.jpg",
+        "alt": "重庆观音桥",
+        "label": "CHONGQING — 2025"
+      },
+      {
+        "src": "/assets/deck-5.jpg",
+        "alt": "大理湖边",
+        "label": "DALI — 2025"
+      }
+    ],
+    "aboutLeadBefore": "多样的项目经历，练出我把产品",
+    "aboutLeadEm": "从 0 孵到 1",
+    "aboutLeadAfter": " 的全流程能力"
+  },
+  "navItems": [
+    {
+      "id": "about",
+      "index": "01",
+      "label": "关于我",
+      "en": "ABOUT"
+    },
+    {
+      "id": "experience",
+      "index": "02",
+      "label": "实习经历",
+      "en": "INTERNSHIP"
+    },
+    {
+      "id": "projects",
+      "index": "03",
+      "label": "项目经历",
+      "en": "PROJECTS"
+    },
+    {
+      "id": "beyond",
+      "index": "04",
+      "label": "工作之外",
+      "en": "BEYOND"
+    },
+    {
+      "id": "contact",
+      "index": "05",
+      "label": "联系我",
+      "en": "CONTACT"
+    }
+  ],
+  "education": [
+    {
+      "id": "sicau",
+      "index": "01",
+      "school": "四川农业大学",
+      "tier": "211",
+      "degree": "本科",
+      "status": "大四在读",
+      "major": "电子商务",
+      "period": "2023.09 — 2027.06",
+      "place": "都江堰校区",
+      "focus": "方向：商务数据 · 产品运营",
+      "note": "从商业的基本盘出发，建立理解用户、业务与组织的第一套坐标。",
+      "photo": "/assets/sicau-gate.jpg",
+      "logo": "/assets/logo-sicau.jpg"
+    },
+    {
+      "id": "hust",
+      "index": "02",
+      "school": "华中科技大学",
+      "tier": "985",
+      "degree": "硕士（保研）",
+      "status": "研 0 · 待入学",
+      "major": "卫生信息管理",
+      "period": "2027.09 入学",
+      "place": "同济医学院",
+      "focus": "研究方向：数字健康 · 医疗大数据",
+      "note": "接着往下走：把产品经验带进医疗场景，学着用研究的方式把问题讲清楚。",
+      "photo": "/assets/hust-gate.jpg",
+      "logo": "/assets/logo-hust.jpg"
+    }
+  ],
+  "aboutFacts": [
+    {
+      "label": "专业排名",
+      "value": "2",
+      "unit": "/ 114",
+      "note": "Top 1.7%"
+    },
+    {
+      "label": "GPA",
+      "value": "4.40",
+      "unit": "/ 5.0",
+      "note": "课程均分 94.34"
+    },
+    {
+      "label": "项目负责人",
+      "value": "5",
+      "unit": "个",
+      "note": "0 → 1 全流程"
+    },
+    {
+      "label": "校园活动",
+      "value": "20",
+      "unit": "+ 场",
+      "note": "服务 2000+ 人次"
+    }
+  ],
+  "strengths": [
+    {
+      "title": "从 0 到 1 的产品落地",
+      "body": "5 段项目经历加一段产品实习，完整走过需求定义、原型设计、跨方协作、上线验收与复盘，每次都是从零开始。"
+    },
+    {
+      "title": "B 端 / C 端双重视角",
+      "body": "既做过面向基层医护的 B 端技术产品，也做过面向家庭与消费者用户的调研、营销策划与内容运营，两端的判断标准都熟悉。"
+    },
+    {
+      "title": "数据与工具兼备",
+      "body": "Python / SQL 做数据分析，Figma / 墨刀出高保真原型，习惯用 Codex 做 Vibe Coding 快速验证想法。"
+    },
+    {
+      "title": "表达与组织",
+      "body": "播音主持背景与 30+ 场活动策划经验，能把复杂方案讲清楚，也能把跨部门的人组织起来。"
+    }
+  ],
+  "skills": [
+    "Figma",
+    "墨刀",
+    "Xmind",
+    "Python",
+    "SQL",
+    "Codex / Vibe Coding",
+    "PRD"
+  ],
+  "certificates": [
+    "CET-6 · 532",
+    "CET-4 · 593",
+    "计算机二级（MS Office）",
+    "计算机三级（网络技术）"
+  ],
+  "internship": {
+    "company": "成都奥胖享测科技有限公司",
+    "companyEn": "AOPANG HEALTH TECH",
+    "role": "产品实习生",
+    "period": "2025.12 — 2026.06",
+    "location": "成都",
+    "proof": {
+      "href": "/docs/internship-proof-2026.pdf",
+      "label": "查看实习证明"
+    },
+    "summary": "在一家 AI 健康自测方向的创业团队，负责竞品研究、需求管理与原型设计，参与一个面向 C 端的健康小程序产品从需求到验收的完整迭代。",
+    "items": [
+      {
+        "no": "01",
+        "label": "竞品调研",
+        "title": "用 12 个维度拆开 AI 健康赛道",
+        "body": "选取赛道内 5 款头部竞品，搭建 12 个核心分析维度，输出竞品分析简报，直接支撑产品功能迭代的取舍。",
+        "metric": "5 款 / 12 维"
+      },
+      {
+        "no": "02",
+        "label": "需求管理",
+        "title": "把 40+ 条反馈收敛成一张优先级清单",
+        "body": "收集整理 40+ 条用户反馈与内部业务需求，完成分类与优先级评估，推动相关问题反馈量下降 30%。",
+        "metric": "40+ 条"
+      },
+      {
+        "no": "03",
+        "label": "产品设计",
+        "title": "15 个高保真页面 + 配套 PRD",
+        "body": "使用墨刀输出 15 个高保真原型页面与简易 PRD，支撑团队内部需求评审，减少研发与业务之间的理解偏差。",
+        "metric": "15 页"
+      },
+      {
+        "no": "04",
+        "label": "验收复盘",
+        "title": "在验收里抠出 20+ 个体验问题",
+        "body": "参与新版本功能验收，识别并记录 20+ 体验类问题推动研发修复，带动报告查看率与付费转化率提升 10%。",
+        "metric": "20+ 个"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "zhiqiao",
+      "mediaLayout": "wide",
+      "index": "P.01",
+      "name": "智叩新程",
+      "nameEn": "SMART PERCUSSION",
+      "subtitle": "面向基层医疗与家庭健康的智慧叩诊系统",
+      "role": "项目负责人",
+      "period": "2024.12 — 2025.10",
+      "tags": [
+        "B 端医疗",
+        "C 端健康",
+        "软硬一体",
+        "商业化"
+      ],
+      "lede": "把一次依赖经验的叩诊，做成一套可采集、可判读、可解释的软硬联动系统 —— 智能叩诊锤 + 叩诊马甲 + 公众号「e 诊听」。",
+      "blocks": [
+        {
+          "label": "问题",
+          "body": "基层医疗机构普遍存在医疗资源短缺、诊断依赖医生个人经验的问题，张力性气胸等危重症难以被及时、准确识别，传统叩诊缺乏客观量化的辅助工具；慢病、老年及家庭人群也缺乏便捷的日常体征监测渠道。"
+        },
+        {
+          "label": "策略",
+          "body": "研发一套集成噪音消除、Ricker 小波变换与集成学习分类的智能叩诊系统，规划「智能叩诊锤 + 公众号 e 诊听」的软硬产品体系；B 端面向基层医护设计快速采集的叩诊流程，C 端通过公众号承接体征记录与健康建议。"
+        },
+        {
+          "label": "结果",
+          "body": "与 4 家企业和单位签订合作协议并推进临床测试；实测叩诊音识别准确率超 95%，可推动基层叩诊初筛效率提升 35%，显著降低人工判读的主观误差；项目入驻大学生创新创业孵化园，获三创赛省级一等奖。"
+        }
+      ],
+      "metrics": [
+        {
+          "value": "95",
+          "unit": "%+",
+          "label": "叩诊音识别准确率"
+        },
+        {
+          "value": "4",
+          "unit": "家",
+          "label": "签订合作的单位"
+        },
+        {
+          "value": "省一",
+          "unit": "",
+          "label": "三创赛省级一等奖"
+        }
+      ],
+      "media": [
+        {
+          "src": "/assets/projects/zhiqiao-1.jpg",
+          "caption": "4家合作企业",
+          "alt": "4家合作企业"
+        },
+        {
+          "src": "/assets/projects/zhiqiao-2.jpg",
+          "caption": "叩诊技术路线",
+          "alt": "叩诊技术路线"
+        },
+        {
+          "src": "/assets/projects/zhiqiao-3.jpg",
+          "caption": "软硬件联动体系",
+          "alt": "软硬件联动体系"
+        }
+      ],
+      "demo": {
+        "src": "/media/zhiqiao-demo.mp4",
+        "poster": "/assets/projects/zhiqiao-poster.jpg",
+        "duration": "1'32\"",
+        "label": "项目介绍片",
+        "note": "介绍项目的政策背景和基层叩诊的现实痛点，讲清以叩诊锤、叩诊马甲为核心的产品体系，以及团队已完成的阶段性成果和技术支持。"
+      },
+      "plan": {
+        "href": "/docs/zhiqiao-plan.pdf",
+        "label": "查看策划书",
+        "meta": "PDF · 商业计划书"
+      },
+      "cover": "/assets/projects/zhiqiao-card.jpg",
+      "logo": "/assets/projects/zhiqiao-logo.png"
+    },
+    {
+      "id": "jiling",
+      "index": "P.02",
+      "name": "稷灵",
+      "nameEn": "AGENT JILING",
+      "subtitle": "面向小农户智慧种植的多模态决策 Agent",
+      "role": "项目负责人",
+      "period": "2025.09 — 2026.01",
+      "tags": [
+        "Agent",
+        "多模态交互",
+        "农业场景",
+        "适老化"
+      ],
+      "lede": "为 2.3 亿小农户设计的种植中枢：基于中国移动九天平台，用一个会说方言、看得懂照片的 Agent，替代「凭经验种地」。",
+      "blocks": [
+        {
+          "label": "问题",
+          "body": "我国 2.3 亿小农户普遍面临生产决策依赖经验、市场信息不对称与适老化操作困难等问题，现有农业 AI 工具成本高、上手门槛高，难以适配小农户的实际生产场景，亟需低门槛、轻量化、普惠化的 Agent 产品。"
+        },
+        {
+          "label": "策略",
+          "body": "基于九天人工智能平台搭建私有农业知识库，采用适老化界面与多模态交互，设计全场景服务、知识问答、病虫害诊断、农事决策四大子智能体，整合气象、行情等多源数据，形成「感知 — 分析 — 决策」工作流。"
+        },
+        {
+          "label": "结果",
+          "body": "输出了可落地试行的 Agent 原型；农业知识库涵盖 12 类主流作物、3000+ 农技知识与病虫害防治方案；测算可帮助小农户亩均生产成本降低约 210 元；项目获挑战杯「人工智能+」专项赛国家级三等奖。"
+        }
+      ],
+      "metrics": [
+        {
+          "value": "4",
+          "unit": "个",
+          "label": "子智能体协同"
+        },
+        {
+          "value": "3000",
+          "unit": "+",
+          "label": "农技知识条目"
+        },
+        {
+          "value": "国三",
+          "unit": "",
+          "label": "挑战杯「人工智能+」"
+        }
+      ],
+      "media": [
+        {
+          "src": "/assets/projects/jiling-1.jpg",
+          "caption": "工作流架构",
+          "alt": "工作流架构"
+        },
+        {
+          "src": "/assets/projects/jiling-2.jpg",
+          "caption": "农业知识库",
+          "alt": "农业知识库"
+        },
+        {
+          "src": "/assets/projects/jiling-3.jpg",
+          "caption": "智能体配置界面",
+          "alt": "智能体配置界面"
+        },
+        {
+          "src": "/assets/projects/jiling-plan-cover.jpg",
+          "caption": "项目策划书封面",
+          "alt": "项目策划书封面"
+        }
+      ],
+      "demo": {
+        "src": "/media/jiling-demo.mp4",
+        "poster": "/assets/poster-jiling.jpg",
+        "duration": "3'00\"",
+        "label": "真实操作录屏",
+        "note": "稷灵智能体的实机演示：天气搜索、知识问答、病虫害图片诊断与农事规划生成。"
+      },
+      "plan": {
+        "href": "/docs/jiling-plan.pdf",
+        "label": "查看策划书",
+        "meta": "PDF · 产品策划案"
+      },
+      "cover": "/assets/projects/jiling-card.jpg",
+      "logo": "/assets/projects/jiling-logo.png"
+    },
+    {
+      "id": "bee",
+      "mediaLayout": "wide",
+      "index": "P.03",
+      "name": "蜂群视觉",
+      "nameEn": "BEE VISION",
+      "subtitle": "面向智慧养蜂的巢内外个体识别与行为量化系统",
+      "role": "项目负责人",
+      "period": "2025.12 — 2026.06",
+      "tags": [
+        "计算机视觉",
+        "数据集构建",
+        "算法交付"
+      ],
+      "lede": "用双域隔离的检测模型，把「开箱检查」变成「摄像头 + 行为指标」，让蜂群健康状态第一次可以被量化。",
+      "blocks": [
+        {
+          "label": "问题",
+          "body": "传统养蜂多依赖人工开箱检查，成本高且判断主观；巢外小目标模糊、巢内高密度遮挡，使个体识别与群体行为量化难度大，亟需采用智能监测方案，为蜂群健康评估、异常行为识别及智慧蜂场管理提供支持。"
+        },
+        {
+          "label": "策略",
+          "body": "采用 YOLOv8s 模型双域隔离建模：巢外提升推理分辨率改善小目标框回归，巢内放宽 NMS 避免相邻个体被误抑制；设计分段交错划分与训练集域平衡重采样；定义蜜蜂通行通量、群体规模、密度热力图等行为指标。"
+        },
+        {
+          "label": "结果",
+          "body": "建成 1196 帧、11.6 万目标框数据集；巢外识别准确率 88%、巢内 97%；测算可帮助养蜂场减少 80% 开箱检查频次，降低人工巡查成本约 30%；项目获挑战杯「揭榜挂帅」专项赛国家级二等奖。"
+        }
+      ],
+      "metrics": [
+        {
+          "value": "88",
+          "unit": "%",
+          "label": "巢外识别准确率"
+        },
+        {
+          "value": "97",
+          "unit": "%",
+          "label": "巢内识别准确率"
+        },
+        {
+          "value": "国二",
+          "unit": "",
+          "label": "挑战杯「揭榜挂帅」"
+        }
+      ],
+      "media": [
+        {
+          "src": "/assets/projects/bee-1.jpg",
+          "caption": "全链路",
+          "alt": "全链路"
+        },
+        {
+          "src": "/assets/projects/bee-2.jpg",
+          "caption": "密度热力图",
+          "alt": "密度热力图"
+        },
+        {
+          "src": "/assets/projects/bee-3.jpg",
+          "caption": "巢内检测结果",
+          "alt": "巢内检测结果"
+        }
+      ],
+      "plan": {
+        "href": "/docs/bee-technical-report.pdf",
+        "label": "查看技术报告",
+        "meta": "PDF · 技术研究报告"
+      },
+      "cover": "/assets/projects/bee-card.jpg",
+      "logo": "/assets/projects/bee-logo.png"
+    },
+    {
+      "id": "aijia",
+      "index": "P.04",
+      "name": "艾佳纸业",
+      "nameEn": "HUANGMEI × AIJIA",
+      "subtitle": "黄梅戏非遗 IP × 生活用纸的跨界营销策划",
+      "role": "核心成员",
+      "period": "2025",
+      "tags": [
+        "品牌营销",
+        "非遗 IP",
+        "活动策划"
+      ],
+      "lede": "把非遗黄梅戏的文化势能，做成一套能落地执行的纸品跨界营销方案 —— 联名包装、商圈快闪、四幕广告片。",
+      "blocks": [
+        {
+          "label": "背景",
+          "body": "艾佳纸业主打原生竹浆生活用纸，具备环保抑菌的产品优势，但面临品牌知名度不足、市场竞争同质化的困境。项目以黄梅戏非遗文化为核心切入点，通过文化赋能产品与全场景营销，打造差异化品牌心智，实现品牌提升与销量增长，同时助力传统文化活化。"
+        },
+        {
+          "label": "策略",
+          "body": "通过 STP 战略锁定家庭、亲子为核心市场，职场女性、年轻情侣为重点拓展市场，定位「文化 + 环保」高品质纸品；依托《天仙配》《女驸马》《打猪草》等经典 IP，打造商超、校园、母婴分层主题活动，配套联名包装与两支主题广告，构建全渠道传播矩阵。"
+        },
+        {
+          "label": "结果",
+          "body": "形成「非遗 IP + 快消品」完整营销体系，覆盖产品联名、场景活动、品牌传播全链路；预期实现总曝光超 1500 万次，核心活动首单转化率达 23%，既为企业打造差异化竞争优势，也为黄梅戏提供生活化传播路径。"
+        }
+      ],
+      "metrics": [
+        {
+          "value": "1500",
+          "unit": "万+",
+          "label": "预期总曝光"
+        },
+        {
+          "value": "23",
+          "unit": "%",
+          "label": "核心活动首单转化"
+        },
+        {
+          "value": "国一",
+          "unit": "",
+          "label": "社科奖市场营销大赛"
+        }
+      ],
+      "media": [
+        {
+          "src": "/assets/projects/aijia-company-logo.jpg",
+          "caption": "艾佳纸业公司logo",
+          "alt": "艾佳纸业公司logo"
+        },
+        {
+          "src": "/assets/projects/aijia-2.jpg",
+          "caption": "黄梅戏联名包装设计",
+          "alt": "黄梅戏联名包装设计"
+        },
+        {
+          "src": "/assets/projects/aijia-3.jpg",
+          "caption": "女驸马活动海报设计",
+          "alt": "女驸马活动海报设计"
+        },
+        {
+          "src": "/assets/projects/aijia-4.jpg",
+          "caption": "天仙配活动海报设计",
+          "alt": "天仙配活动海报设计"
+        },
+        {
+          "src": "/assets/projects/aijia-5.jpg",
+          "caption": "宣传海报设计",
+          "alt": "宣传海报设计"
+        }
+      ],
+      "plan": {
+        "href": "/docs/aijia-plan.pdf",
+        "label": "查看策划书",
+        "meta": "PDF · 营销策划案"
+      },
+      "cover": "/assets/projects/aijia-card.jpg",
+      "logo": "/assets/projects/aijia-logo.png"
+    },
+    {
+      "id": "jiaozi",
+      "index": "P.05",
+      "name": "饺香入市",
+      "nameEn": "DUMPLING LAUNCH",
+      "subtitle": "正大鲜猪肉饺子上市表现与优化策略研究",
+      "role": "项目负责人",
+      "period": "2025",
+      "tags": [
+        "数据分析",
+        "消费者洞察",
+        "新品上市"
+      ],
+      "lede": "用数据回答一个很具体的问题：新品饺子上了货架，卖得怎么样、谁在买、下一版该改什么。",
+      "blocks": [
+        {
+          "label": "背景",
+          "body": "速冻水饺行业同质化竞争加剧，健康化消费趋势凸显，正大依托全产业链优势推出无抗鲜猪肉饺子系列新品。项目采用「问卷调查 + Python 电商评论挖掘」的混合研究法，系统评估新品市场表现、挖掘用户痛点与优化方向，为产品迭代和营销决策提供数据支撑。"
+        },
+        {
+          "label": "策略",
+          "body": "回收 603 份有效问卷覆盖各级城市，明确 26—45 岁家庭消费决策者为核心客群；通过回归分析与 IPA 分析，验证原料安全、包装密封为核心优势，皮易破、口味单一、促销不足为显著痛点，锁定价格与品牌信任为优先优化项；结合 224 条电商评论 NLP 分析，补充定位物流、促销规则等服务短板。"
+        },
+        {
+          "label": "结果",
+          "body": "输出完整市场研究报告，明确产品「优势突出、体验短板明显」的市场定位；基于 4P 框架提出产品工艺升级、分层定价、渠道补齐、精准营销的全维度可落地策略；构建「定量问卷 + 文本挖掘」的快消新品评估方法论，可复用同类产品上市复盘。"
+        }
+      ],
+      "metrics": [
+        {
+          "value": "603",
+          "unit": "份",
+          "label": "有效问卷"
+        },
+        {
+          "value": "224",
+          "unit": "条",
+          "label": "电商评论挖掘"
+        },
+        {
+          "value": "省二",
+          "unit": "",
+          "label": "正大杯市场调查与分析大赛"
+        }
+      ],
+      "media": [
+        {
+          "src": "/assets/projects/jiaozi-1.jpg",
+          "caption": "IPA象限图",
+          "alt": "IPA象限图"
+        },
+        {
+          "src": "/assets/projects/jiaozi-2.jpg",
+          "caption": "产品满意度调查",
+          "alt": "产品满意度调查"
+        },
+        {
+          "src": "/assets/projects/jiaozi-3.jpg",
+          "caption": "电商评论情感分析",
+          "alt": "电商评论情感分析"
+        },
+        {
+          "src": "/assets/projects/jiaozi-4.jpg",
+          "caption": "电商评论词云图",
+          "alt": "电商评论词云图"
+        }
+      ],
+      "plan": {
+        "href": "/docs/jiaozi-plan.pdf",
+        "label": "查看策划书",
+        "meta": "PDF · 研究报告"
+      },
+      "cover": "/assets/projects/jiaozi-card.jpg",
+      "logo": "/assets/projects/jiaozi-logo.png"
+    },
+    {
+      "id": "jieneng",
+      "index": "P.06",
+      "name": "秸能智变",
+      "nameEn": "STRAWGENIUS",
+      "subtitle": "秸秆快炭化与碳中和乡村一体化方案",
+      "role": "核心成员",
+      "period": "2026",
+      "tags": [
+        "绿色科技",
+        "碳汇",
+        "软硬一体"
+      ],
+      "lede": "把「烧不得、运不起」的秸秆，做成一套能开进田里的移动碳化 + 碳汇平台方案。",
+      "blocks": [
+        {
+          "label": "背景",
+          "body": "我国年产秸秆约 8.65 亿吨，传统焚烧填埋造成严重大气污染与千亿级资源浪费；固定式碳化设备运输成本高、场景适配性差，难以覆盖分散耕地。伴随双碳战略推进、秸秆资源化利用率考核趋严及 CCER 碳汇市场重启，行业亟需「移动化 + 智能化 + 数字化」的高值化利用方案。"
+        },
+        {
+          "label": "规划",
+          "body": "硬件端为移动式秸秆快炭化装置，搭载 YOLOv8 视觉算法自动识别 8 类秸秆并匹配差异化碳化参数，采用 PID 智能控温与微波热解工艺，能源利用率达 85%，PM2.5 排放降 90% 以上，模块化设计适配田间就地处理，运输成本降 60%—80%；软件端为 EcoStraw 碳汇平台，集成预约调度、碳汇核算与区块链溯源，配套多元盈利模式。"
+        },
+        {
+          "label": "成果",
+          "body": "秸秆识别准确率 ≥95%，生物炭产率稳定 25%—40%，单台小时处理量 500kg，单位能耗降至 90 元/吨，形成多项专利壁垒；与川辽两地 7 家农企、合作社达成合作，落地县域示范项目；获 4 项国家级、省级创新创业奖项，每吨秸秆实现 2.5 吨 CO₂ 当量减排。"
+        }
+      ],
+      "metrics": [
+        {
+          "value": "8.65",
+          "unit": "亿吨",
+          "label": "全国秸秆年产量"
+        },
+        {
+          "value": "95",
+          "unit": "%+",
+          "label": "秸秆识别准确率"
+        },
+        {
+          "value": "2.5",
+          "unit": "吨",
+          "label": "每吨秸秆 CO₂ 减排"
+        }
+      ],
+      "media": [
+        {
+          "src": "/assets/projects/jieneng-1.jpg",
+          "caption": "核心技术",
+          "alt": "核心技术"
+        },
+        {
+          "src": "/assets/projects/jieneng-2.jpg",
+          "caption": "竞品分析",
+          "alt": "竞品分析"
+        },
+        {
+          "src": "/assets/projects/jieneng-3.jpg",
+          "caption": "商业模式设计",
+          "alt": "商业模式设计"
+        },
+        {
+          "src": "/assets/projects/jieneng-4.jpg",
+          "caption": "碳化装置设计",
+          "alt": "碳化装置设计"
+        }
+      ],
+      "plan": {
+        "href": "/docs/jieneng-plan.pdf",
+        "label": "查看策划书",
+        "meta": "PDF · 项目方案"
+      },
+      "deck": {
+        "href": "/docs/jieneng-ppt.pdf",
+        "label": "查看 PPT"
+      },
+      "cover": "/assets/projects/jieneng-card.jpg",
+      "logo": "/assets/projects/jieneng-logo.png"
+    }
+  ],
+  "beyond": [
+    {
+      "index": "A",
+      "title": "舞台与策划",
+      "body": "四川农业大学大学生艺术团播音主持中心负责人。主持、参演各类文艺活动 30+ 场，组织策划各类活动 20+ 场，从选题、流程到人员安排与现场控场都由我推进，服务 2000+ 人次。",
+      "stat": "30+ 场"
+    },
+    {
+      "index": "B",
+      "title": "内容与运营",
+      "body": "运营与维护部门 QQ 号，整合宣传物料、撰写文案内容。累计说说点赞 3000+，空间浏览量 1 万+。",
+      "stat": "3000+ 赞"
+    }
+  ],
+  "beyondGallery": [
+    {
+      "src": "/assets/stage-01.jpg",
+      "alt": "《我自豪，我是川农人》朗诵",
+      "caption": "《我自豪，我是川农人》朗诵"
+    },
+    {
+      "src": "/assets/stage-02.jpg",
+      "alt": "《雷雨》话剧演出",
+      "caption": "《雷雨》话剧演出"
+    },
+    {
+      "src": "/assets/stage-03.jpg",
+      "alt": "《雾重庆》朗诵",
+      "caption": "《雾重庆》朗诵"
+    },
+    {
+      "src": "/assets/stage-04.jpg",
+      "alt": "校史主题晚会主持",
+      "caption": "校史主题晚会 · 主持"
+    },
+    {
+      "src": "/assets/stage-05.jpg",
+      "alt": "音乐与舞蹈专场主持",
+      "caption": "音乐与舞蹈专场 · 主持"
+    },
+    {
+      "src": "/assets/stage-06.jpg",
+      "alt": "校史主题晚会谢幕",
+      "caption": "校史主题晚会 · 谢幕"
+    },
+    {
+      "src": "/assets/stage-07.jpg",
+      "alt": "《活着》话剧演出",
+      "caption": "《活着》话剧演出"
+    }
+  ],
+  "contact": {
+    "kicker": "05 — 联系我",
+    "title": "一起做些有意思、\n有价值的事。",
+    "note": "如果你在做传统产品、AI 产品，需要一位能从 0 到 1 推动落地的产品经理，欢迎随时找我聊聊。"
+  }
+}
