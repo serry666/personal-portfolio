@@ -5505,3 +5505,324 @@
   align-self: center;
   margin-top: 0;
 }
+
+/* ============================================================ 手机端适配（≤ 900px） */
+
+@media (max-width: 900px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  /* 导航：收成一条，隐藏章节菜单，避免把页面撑到 1240 宽 */
+  .nav,
+  .nav-inner {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .nav-menu,
+  .nav-links,
+  .nav-list {
+    display: none !important;
+  }
+
+  .nav-right {
+    margin-left: auto;
+  }
+
+  .nav-mail {
+    display: none;
+  }
+
+  .shell {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .section {
+    min-height: auto;
+    padding-block: calc(var(--nav-h) + 24px) 48px;
+  }
+
+  /* 首屏 */
+  .hero {
+    min-height: 100svh;
+  }
+
+  .hero-grid,
+  .hero-inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .hero-title {
+    font-size: clamp(38px, 13vw, 64px);
+  }
+
+  /* 关于我 */
+  .about-top,
+  .about-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px;
+  }
+
+  .about-portrait {
+    max-width: 260px;
+  }
+
+  .about-lead {
+    font-size: clamp(22px, 6.4vw, 30px);
+    line-height: 1.35;
+  }
+
+  .about-intro,
+  .about-body {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .about-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 14px;
+  }
+
+  /* 学习坐标 */
+  .study-grid {
+    grid-template-columns: 1fr !important;
+    gap: 20px;
+  }
+
+  /* 个人优势 */
+  .strength-list,
+  .capability-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .chips-row {
+    flex-wrap: wrap;
+  }
+
+  /* 实习 */
+  .exp-card {
+    grid-template-columns: 1fr !important;
+    gap: 24px;
+  }
+
+  .exp-item {
+    grid-template-columns: 34px 1fr !important;
+  }
+
+  /* 项目：文件夹与卡片 */
+  .folder-stage,
+  .folder-stage.is-open {
+    min-height: 0;
+  }
+
+  .folder,
+  .folder.is-open {
+    position: relative;
+    width: min(78vw, 320px) !important;
+    height: auto;
+  }
+
+  .file-card,
+  .folder.is-open .file-card {
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
+    width: 100% !important;
+    max-width: 420px;
+    margin: 0 auto 16px !important;
+    transform: none !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+  }
+
+  .folder.is-open .folder-stage .file-card {
+    transform: none !important;
+  }
+
+  .folder-close,
+  .folder-close.is-visible {
+    position: static;
+    margin: 8px auto 0;
+    writing-mode: horizontal-tb;
+    flex-direction: row;
+    transform: none;
+  }
+
+  /* 项目弹窗 */
+  .proj-modal-panel {
+    width: 94vw;
+    max-height: 92svh;
+    padding: 20px;
+  }
+
+  .proj-modal-head h2 {
+    font-size: 26px;
+  }
+
+  .proj-strip-item {
+    height: 180px;
+  }
+
+  /* 工作之外 */
+  .beyond-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .ring-gallery {
+    height: 200px;
+  }
+
+  .ring-item {
+    max-width: 62vw !important;
+  }
+
+  /* AI 编程 */
+  .vibe-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .vibe-item {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 18px 0;
+  }
+
+  .vibe-title {
+    font-size: clamp(26px, 8vw, 40px);
+  }
+
+  /* 联系我 */
+  .contact-top,
+  .contact-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .contact-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+/* 手机端：收起时只显示文件夹，展开时卡片单列堆叠 */
+@media (max-width: 900px) {
+  .folder-stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    perspective: none;
+    min-height: 0;
+    padding-bottom: 8px;
+  }
+
+  .folder:not(.is-open) .file-card {
+    display: none;
+  }
+
+  .folder:not(.is-open) {
+    justify-content: center;
+  }
+
+  .folder.is-open .folder-stage { gap: 16px; }
+
+  .file-card,
+  .folder.is-open .file-card,
+  .folder.is-open .folder-stage .file-card {
+    position: static !important;
+    inset: auto !important;
+    width: min(100%, 420px) !important;
+    margin: 0 auto !important;
+    transform: none !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    visibility: visible !important;
+  }
+
+  .file-card-media {
+    aspect-ratio: 16 / 9;
+  }
+
+  .file-card-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* 文件夹本身手机端小一点，居中 */
+  .folder {
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 900px) {
+  /* 关闭按钮：手机端浮在底部中间 */
+  .folder-close,
+  .folder-close.is-visible {
+    position: fixed;
+    left: 50%;
+    right: auto;
+    bottom: 18px;
+    top: auto;
+    transform: translateX(-50%);
+    writing-mode: horizontal-tb;
+    flex-direction: row;
+    gap: 8px;
+    padding: 10px 20px;
+    font-size: 11px;
+    z-index: 60;
+  }
+
+  /* 弹窗正文：标签与内容上下排列 */
+  .case-block {
+    grid-template-columns: 1fr !important;
+    gap: 6px;
+  }
+
+  .proj-modal-meta {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .proj-modal-meta .case-plan {
+    margin-left: 0 !important;
+  }
+
+  .proj-modal-head {
+    gap: 10px;
+  }
+
+  .proj-modal-head h2 {
+    font-size: 26px;
+  }
+
+  .proj-modal-logo {
+    width: 46px;
+    height: 46px;
+  }
+}
+
+@media (max-width: 900px) {
+  .beyond-statement {
+    font-size: clamp(17px, 4.6vw, 22px);
+    line-height: 1.7;
+  }
+
+  .ring-item {
+    max-width: 46vw !important;
+  }
+
+  .beyond-gallery-head {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+  }
+
+  .vibe-note,
+  .contact-note {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+}
