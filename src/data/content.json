@@ -20,32 +20,32 @@
       "previously": "成都奥胖享测科技 · 产品实习生"
     },
     "heroPhoto": {
-      "src": "/assets/hero-photo-2027.jpg",
+      "src": "/assets/hero-photo-2027.webp",
       "caption": "FU SHANWEI — 2026"
     },
     "heroPhotos": [
       {
-        "src": "/assets/hero-photo-2027.jpg",
+        "src": "/assets/hero-photo-2027.webp",
         "alt": "厦门海边",
         "label": "XIAMEN — 2026"
       },
       {
-        "src": "/assets/deck-1.jpg",
+        "src": "/assets/deck-1.webp",
         "alt": "咖啡馆",
         "label": "CAFE — 2026"
       },
       {
-        "src": "/assets/deck-2.jpg",
+        "src": "/assets/deck-2.webp",
         "alt": "咖啡馆窗边",
         "label": "CAFE II — 2026"
       },
       {
-        "src": "/assets/deck-3.jpg",
+        "src": "/assets/deck-3.webp",
         "alt": "重庆观音桥",
         "label": "CHONGQING — 2025"
       },
       {
-        "src": "/assets/deck-5.jpg",
+        "src": "/assets/deck-5.webp",
         "alt": "大理湖边",
         "label": "DALI — 2025"
       }
@@ -99,7 +99,7 @@
       "place": "都江堰校区",
       "focus": "方向：商务数据 · 产品运营",
       "note": "从商业的基本盘出发，建立理解用户、业务与组织的第一套坐标。",
-      "photo": "/assets/sicau-gate.jpg",
+      "photo": "/assets/sicau-gate.webp",
       "logo": "/assets/logo-sicau.jpg"
     },
     {
@@ -114,7 +114,7 @@
       "place": "同济医学院",
       "focus": "研究方向：数字健康 · 医疗大数据",
       "note": "接着往下走：把产品经验带进医疗场景，学着用研究的方式把问题讲清楚。",
-      "photo": "/assets/hust-gate.jpg",
+      "photo": "/assets/hust-gate.webp",
       "logo": "/assets/logo-hust.jpg"
     }
   ],
@@ -269,24 +269,24 @@
       ],
       "media": [
         {
-          "src": "/assets/projects/zhiqiao-1.jpg",
+          "src": "/assets/projects/zhiqiao-1.webp",
           "caption": "4家合作企业",
           "alt": "4家合作企业"
         },
         {
-          "src": "/assets/projects/zhiqiao-2.jpg",
+          "src": "/assets/projects/zhiqiao-2.webp",
           "caption": "叩诊技术路线",
           "alt": "叩诊技术路线"
         },
         {
-          "src": "/assets/projects/zhiqiao-3.jpg",
+          "src": "/assets/projects/zhiqiao-3.webp",
           "caption": "软硬件联动体系",
           "alt": "软硬件联动体系"
         }
       ],
       "demo": {
         "src": "/media/zhiqiao-demo.mp4",
-        "poster": "/assets/projects/zhiqiao-poster.jpg",
+        "poster": "/assets/projects/zhiqiao-poster.webp",
         "duration": "1'32\"",
         "label": "项目介绍片",
         "note": "介绍项目的政策背景和基层叩诊的现实痛点，讲清以叩诊锤、叩诊马甲为核心的产品体系，以及团队已完成的阶段性成果和技术支持。"
@@ -296,7 +296,7 @@
         "label": "查看策划书",
         "meta": "PDF · 商业计划书"
       },
-      "cover": "/assets/projects/zhiqiao-card.jpg",
+      "cover": "/assets/projects/zhiqiao-card.webp",
       "logo": "/assets/projects/zhiqiao-logo.png"
     },
     {
@@ -347,29 +347,29 @@
       ],
       "media": [
         {
-          "src": "/assets/projects/jiling-1.jpg",
+          "src": "/assets/projects/jiling-1.webp",
           "caption": "工作流架构",
           "alt": "工作流架构"
         },
         {
-          "src": "/assets/projects/jiling-2.jpg",
+          "src": "/assets/projects/jiling-2.webp",
           "caption": "农业知识库",
           "alt": "农业知识库"
         },
         {
-          "src": "/assets/projects/jiling-3.jpg",
+          "src": "/assets/projects/jiling-3.webp",
           "caption": "智能体配置界面",
           "alt": "智能体配置界面"
         },
         {
-          "src": "/assets/projects/jiling-plan-cover.jpg",
+          "src": "/assets/projects/jiling-plan-cover.webp",
           "caption": "项目策划书封面",
           "alt": "项目策划书封面"
         }
       ],
       "demo": {
         "src": "/media/jiling-demo.mp4",
-        "poster": "/assets/poster-jiling.jpg",
+        "poster": "/assets/poster-jiling.webp",
         "duration": "3'00\"",
         "label": "真实操作录屏",
         "note": "稷灵智能体的实机演示：天气搜索、知识问答、病虫害图片诊断与农事规划生成。"
@@ -379,7 +379,7 @@
         "label": "查看策划书",
         "meta": "PDF · 产品策划案"
       },
-      "cover": "/assets/projects/jiling-card.jpg",
+      "cover": "/assets/projects/jiling-card.webp",
       "logo": "/assets/projects/jiling-logo.png"
     },
     {
@@ -430,17 +430,17 @@
       ],
       "media": [
         {
-          "src": "/assets/projects/bee-1.jpg",
+          "src": "/assets/projects/bee-1.webp",
           "caption": "全链路",
           "alt": "全链路"
         },
         {
-          "src": "/assets/projects/bee-2.jpg",
+          "src": "/assets/projects/bee-2.webp",
           "caption": "密度热力图",
           "alt": "密度热力图"
         },
         {
-          "src": "/assets/projects/bee-3.jpg",
+          "src": "/assets/projects/bee-3.webp",
           "caption": "巢内检测结果",
           "alt": "巢内检测结果"
         }
@@ -450,7 +450,7 @@
         "label": "查看技术报告",
         "meta": "PDF · 技术研究报告"
       },
-      "cover": "/assets/projects/bee-card.jpg",
+      "cover": "/assets/projects/bee-card.webp",
       "logo": "/assets/projects/bee-logo.png"
     },
     {
@@ -505,22 +505,22 @@
           "alt": "艾佳纸业公司logo"
         },
         {
-          "src": "/assets/projects/aijia-2.jpg",
+          "src": "/assets/projects/aijia-2.webp",
           "caption": "黄梅戏联名包装设计",
           "alt": "黄梅戏联名包装设计"
         },
         {
-          "src": "/assets/projects/aijia-3.jpg",
+          "src": "/assets/projects/aijia-3.webp",
           "caption": "女驸马活动海报设计",
           "alt": "女驸马活动海报设计"
         },
         {
-          "src": "/assets/projects/aijia-4.jpg",
+          "src": "/assets/projects/aijia-4.webp",
           "caption": "天仙配活动海报设计",
           "alt": "天仙配活动海报设计"
         },
         {
-          "src": "/assets/projects/aijia-5.jpg",
+          "src": "/assets/projects/aijia-5.webp",
           "caption": "宣传海报设计",
           "alt": "宣传海报设计"
         }
@@ -530,7 +530,7 @@
         "label": "查看策划书",
         "meta": "PDF · 营销策划案"
       },
-      "cover": "/assets/projects/aijia-card.jpg",
+      "cover": "/assets/projects/aijia-card.webp",
       "logo": "/assets/projects/aijia-logo.png"
     },
     {
@@ -580,22 +580,22 @@
       ],
       "media": [
         {
-          "src": "/assets/projects/jiaozi-1.jpg",
+          "src": "/assets/projects/jiaozi-1.webp",
           "caption": "IPA象限图",
           "alt": "IPA象限图"
         },
         {
-          "src": "/assets/projects/jiaozi-2.jpg",
+          "src": "/assets/projects/jiaozi-2.webp",
           "caption": "产品满意度调查",
           "alt": "产品满意度调查"
         },
         {
-          "src": "/assets/projects/jiaozi-3.jpg",
+          "src": "/assets/projects/jiaozi-3.webp",
           "caption": "电商评论情感分析",
           "alt": "电商评论情感分析"
         },
         {
-          "src": "/assets/projects/jiaozi-4.jpg",
+          "src": "/assets/projects/jiaozi-4.webp",
           "caption": "电商评论词云图",
           "alt": "电商评论词云图"
         }
@@ -605,7 +605,7 @@
         "label": "查看策划书",
         "meta": "PDF · 研究报告"
       },
-      "cover": "/assets/projects/jiaozi-card.jpg",
+      "cover": "/assets/projects/jiaozi-card.webp",
       "logo": "/assets/projects/jiaozi-logo.png"
     },
     {
@@ -655,22 +655,22 @@
       ],
       "media": [
         {
-          "src": "/assets/projects/jieneng-1.jpg",
+          "src": "/assets/projects/jieneng-1.webp",
           "caption": "核心技术",
           "alt": "核心技术"
         },
         {
-          "src": "/assets/projects/jieneng-2.jpg",
+          "src": "/assets/projects/jieneng-2.webp",
           "caption": "竞品分析",
           "alt": "竞品分析"
         },
         {
-          "src": "/assets/projects/jieneng-3.jpg",
+          "src": "/assets/projects/jieneng-3.webp",
           "caption": "商业模式设计",
           "alt": "商业模式设计"
         },
         {
-          "src": "/assets/projects/jieneng-4.jpg",
+          "src": "/assets/projects/jieneng-4.webp",
           "caption": "碳化装置设计",
           "alt": "碳化装置设计"
         }
@@ -684,7 +684,7 @@
         "href": "/docs/jieneng-ppt.pdf",
         "label": "查看 PPT"
       },
-      "cover": "/assets/projects/jieneng-card.jpg",
+      "cover": "/assets/projects/jieneng-card.webp",
       "logo": "/assets/projects/jieneng-logo.png"
     }
   ],
@@ -704,37 +704,37 @@
   ],
   "beyondGallery": [
     {
-      "src": "/assets/stage-01.jpg",
+      "src": "/assets/stage-01.webp",
       "alt": "《我自豪，我是川农人》朗诵",
       "caption": "《我自豪，我是川农人》朗诵"
     },
     {
-      "src": "/assets/stage-02.jpg",
+      "src": "/assets/stage-02.webp",
       "alt": "《雷雨》话剧演出",
       "caption": "《雷雨》话剧演出"
     },
     {
-      "src": "/assets/stage-03.jpg",
+      "src": "/assets/stage-03.webp",
       "alt": "《雾重庆》朗诵",
       "caption": "《雾重庆》朗诵"
     },
     {
-      "src": "/assets/stage-04.jpg",
+      "src": "/assets/stage-04.webp",
       "alt": "校史主题晚会主持",
       "caption": "校史主题晚会 · 主持"
     },
     {
-      "src": "/assets/stage-05.jpg",
+      "src": "/assets/stage-05.webp",
       "alt": "音乐与舞蹈专场主持",
       "caption": "音乐与舞蹈专场 · 主持"
     },
     {
-      "src": "/assets/stage-06.jpg",
+      "src": "/assets/stage-06.webp",
       "alt": "校史主题晚会谢幕",
       "caption": "校史主题晚会 · 谢幕"
     },
     {
-      "src": "/assets/stage-07.jpg",
+      "src": "/assets/stage-07.webp",
       "alt": "《活着》话剧演出",
       "caption": "《活着》话剧演出"
     }

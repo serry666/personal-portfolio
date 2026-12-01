@@ -32,7 +32,7 @@ export default function Hero() {
   return (
     <section className="hero" id="top">
       <div className="hero-bg" aria-hidden="true">
-        <img className="hero-texture" src="/assets/hero-texture.jpg" alt="" />
+        <img className="hero-texture" src="/assets/hero-texture.webp" alt="" />
         <div className="hero-veil" />
         <div className="hero-grid" />
       </div>
