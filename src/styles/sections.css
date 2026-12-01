@@ -5826,3 +5826,103 @@
     line-height: 1.8;
   }
 }
+
+/* ===== 手机端最终修正（最高优先级，放文件末尾） ===== */
+@media (max-width: 900px) {
+  /* 关于我数字条：两列，不溢出 */
+  .about-facts {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  .about-facts .fact {
+    min-width: 0 !important;
+    width: auto !important;
+    padding: 12px 12px 10px !important;
+  }
+
+  .about-facts .fact-value {
+    font-size: 26px !important;
+  }
+
+  .about-facts .fact-note {
+    font-size: 9px !important;
+    line-height: 1.35 !important;
+    white-space: normal !important;
+  }
+
+  /* 项目：展开后文件夹收起，卡片按正常文档流堆叠，不再压住下个板块 */
+  .folder,
+  .folder.is-open {
+    height: auto !important;
+    min-height: 0 !important;
+    width: min(78vw, 320px) !important;
+    margin-inline: auto !important;
+  }
+
+  .folder.is-open .folder-cover,
+  .folder.is-open .folder-papers,
+  .folder.is-open .folder-paper {
+    display: none !important;
+  }
+
+  .folder-stage {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 16px !important;
+    height: auto !important;
+    min-height: 0 !important;
+    perspective: none !important;
+    padding-bottom: 90px !important;
+  }
+
+  .folder:not(.is-open) .folder-stage {
+    padding-bottom: 0 !important;
+  }
+
+  .folder:not(.is-open) .file-card {
+    display: none !important;
+  }
+
+  .file-card,
+  .folder.is-open .file-card,
+  .folder.is-open .folder-stage .file-card,
+  .folder-stage .file-card {
+    position: static !important;
+    inset: auto !important;
+    left: auto !important;
+    top: auto !important;
+    transform: none !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    width: min(100%, 420px) !important;
+    margin: 0 auto !important;
+  }
+}
+
+@media (max-width: 900px) {
+  /* 展开时让文件夹容器彻底脱离固定比例，卡片正常撑开高度 */
+  .folder.is-open {
+    aspect-ratio: auto !important;
+    height: auto !important;
+    width: 100% !important;
+    max-width: 460px;
+  }
+
+  .folder.is-open .folder-stage {
+    position: static !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .folder.is-open .folder-cover,
+  .folder.is-open .folder-paper,
+  .folder.is-open .folder-papers {
+    display: none !important;
+  }
+}
