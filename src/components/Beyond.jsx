@@ -1,5 +1,5 @@
 ﻿import { useEffect, useRef } from 'react'
-import { beyond, beyondGallery } from '../data/profile'
+import { beyond, beyondGallery, sections } from '../data/profile'
 import Reveal from './Reveal'
 import SectionHead from './SectionHead'
 
@@ -119,9 +119,9 @@ export default function Beyond() {
       <div className="shell">
         <SectionHead
           index="04"
-          title="工作之外"
-          en="BEYOND THE SCREEN"
-          note="舞台上、镜头后、评论区里，也在练习同一件事：怎么让人愿意听你讲完一句话。"
+          title={sections.beyond.title}
+          en={sections.beyond.en}
+          note={sections.beyond.note}
         />
 
         <Reveal as="p" className="beyond-statement">

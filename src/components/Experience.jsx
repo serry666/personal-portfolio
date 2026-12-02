@@ -1,4 +1,4 @@
-﻿import { internship } from '../data/profile'
+﻿import { internship, sections } from '../data/profile'
 import Reveal from './Reveal'
 import SectionHead from './SectionHead'
 
@@ -8,9 +8,9 @@ export default function Experience() {
       <div className="shell">
         <SectionHead
           index="02"
-          title="实习经历"
-          en="INTERNSHIP"
-          note="在一家 AI 健康方向的创业团队，完整参与一次产品迭代：从竞品判断、需求取舍，到原型、评审与验收复盘。"
+          title={sections.experience.title}
+          en={sections.experience.en}
+          note={sections.experience.note}
         />
 
         <Reveal className="exp-card">

@@ -1,52 +1,40 @@
 import SectionHead from './SectionHead'
 import Reveal from './Reveal'
-
-const ITEMS = [
-  {
-    no: '01',
-    title: '从真实问题出发',
-    body: '先确认谁真的会遇到，为什么现有方案没有解决。',
-  },
-  {
-    no: '02',
-    title: '把产品判断写清楚',
-    body: '定义核心矛盾、用户任务、边界与最小可用链路。',
-  },
-  {
-    no: '03',
-    title: '和 AI 一起做出 MVP',
-    body: '让交互尽早可用，让判断尽早接受真实体验检验。',
-  },
-  {
-    no: '04',
-    title: '在使用中继续改',
-    body: '不是生成一次就结束，而是复盘问题，重写方案，反复自洽。',
-  },
-]
+import { vibe, sections } from '../data/profile'
 
 export default function VibeCoding() {
+  const lines = String(vibe.title || '').split('\n')
+  const head = lines[0] || ''
+  const line2 = lines[1] || ''
+  const em = vibe.titleEm || ''
+  const idx = em ? line2.indexOf(em) : -1
+  const before = idx >= 0 ? line2.slice(0, idx) : line2
+  const after = idx >= 0 ? line2.slice(idx + em.length) : ''
+
   return (
     <section className="section" id="vibecoding">
       <div className="shell">
         <SectionHead
           index="04"
-          title="AI 编程"
-          en="VIBE CODING JOURNEY"
-          note="我不把 Vibe Coding 当成「让 AI 帮我写代码」，而把它当作一种产品验证方式。"
+          title={sections.vibecoding.title}
+          en={sections.vibecoding.en}
+          note={sections.vibecoding.note}
         />
 
         <Reveal as="h2" className="vibe-title">
-          AI 让想法，
+          {head}
           <br />
-          更快拥有<em>可使用的形状</em>。
+          {before}
+          {idx >= 0 ? <em>{em}</em> : null}
+          {after}
         </Reveal>
 
         <Reveal as="p" className="vibe-note" delay={80}>
-          先把问题想清楚，再尽快做出真实交互，让判断继续往下走，而不是只停在 PRD 里。
+          {vibe.note}
         </Reveal>
 
         <div className="vibe-grid">
-          {ITEMS.map((item, i) => (
+          {vibe.items.map((item, i) => (
             <Reveal className="vibe-item" key={item.no} delay={120 + i * 70}>
               <span className="vibe-no">{item.no}</span>
               <h3>{item.title}</h3>

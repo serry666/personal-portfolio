@@ -76,7 +76,7 @@
     {
       "id": "beyond",
       "index": "04",
-      "label": "工作之外",
+      "label": "兴趣爱好",
       "en": "BEYOND"
     },
     {
@@ -454,84 +454,83 @@
       "logo": "/assets/projects/bee-logo.png"
     },
     {
-      "id": "aijia",
+      "id": "jieneng",
       "index": "P.04",
-      "name": "艾佳纸业",
-      "nameEn": "HUANGMEI × AIJIA",
-      "subtitle": "黄梅戏非遗 IP × 生活用纸的跨界营销策划",
+      "name": "秸能智变",
+      "nameEn": "STRAWGENIUS",
+      "subtitle": "秸秆快炭化与碳中和乡村一体化方案",
       "role": "核心成员",
-      "period": "2025",
+      "period": "2026",
       "tags": [
-        "市场营销",
-        "非遗 IP",
-        "活动策划"
+        "绿色科技",
+        "AI碳化",
+        "软硬一体"
       ],
-      "lede": "把非遗黄梅戏的文化势能，做成一套能落地执行的纸品跨界营销方案 —— 联名包装、商圈快闪、四幕广告片。",
+      "lede": "把「烧不得、运不起」的秸秆，做成一套能开进田里的移动碳化 + 碳汇平台方案。",
       "blocks": [
         {
           "label": "背景",
-          "body": "艾佳纸业主打原生竹浆生活用纸，具备环保抑菌的产品优势，但面临品牌知名度不足、市场竞争同质化的困境。项目以黄梅戏非遗文化为核心切入点，通过文化赋能产品与全场景营销，打造差异化品牌心智，实现品牌提升与销量增长，同时助力传统文化活化。"
+          "body": "我国年产秸秆约 8.65 亿吨，传统焚烧填埋造成严重大气污染与千亿级资源浪费；固定式碳化设备运输成本高、场景适配性差，难以覆盖分散耕地。伴随双碳战略推进、秸秆资源化利用率考核趋严及 CCER 碳汇市场重启，行业亟需「移动化 + 智能化 + 数字化」的高值化利用方案。"
         },
         {
-          "label": "策略",
-          "body": "通过 STP 战略锁定家庭、亲子为核心市场，职场女性、年轻情侣为重点拓展市场，定位「文化 + 环保」高品质纸品；依托《天仙配》《女驸马》《打猪草》等经典 IP，打造商超、校园、母婴分层主题活动，配套联名包装与两支主题广告，构建全渠道传播矩阵。"
+          "label": "规划",
+          "body": "硬件端为移动式秸秆快炭化装置，搭载 YOLOv8 视觉算法自动识别 8 类秸秆并匹配差异化碳化参数，采用 PID 智能控温与微波热解工艺，能源利用率达 85%，PM2.5 排放降 90% 以上，模块化设计适配田间就地处理，运输成本降 60%—80%；软件端为 EcoStraw 碳汇平台，集成预约调度、碳汇核算与区块链溯源，配套多元盈利模式。"
         },
         {
-          "label": "结果",
-          "body": "形成「非遗 IP + 快消品」完整营销体系，覆盖产品联名、场景活动、品牌传播全链路；预期实现总曝光超 1500 万次，核心活动首单转化率达 23%，既为企业打造差异化竞争优势，也为黄梅戏提供生活化传播路径。"
+          "label": "成果",
+          "body": "秸秆识别准确率 ≥95%，生物炭产率稳定 25%—40%，单台小时处理量 500kg，单位能耗降至 90 元/吨，形成多项专利壁垒；与川辽两地 7 家农企、合作社达成合作，落地县域示范项目；获 4 项国家级、省级创新创业奖项，每吨秸秆实现 2.5 吨 CO₂ 当量减排。"
         }
       ],
       "metrics": [
         {
-          "value": "1500",
-          "unit": "万+",
-          "label": "预期总曝光"
+          "value": "8.65",
+          "unit": "亿吨",
+          "label": "全国秸秆年产量"
         },
         {
-          "value": "23",
-          "unit": "%",
-          "label": "核心活动首单转化"
+          "value": "95",
+          "unit": "%+",
+          "label": "秸秆识别准确率"
         },
         {
-          "value": "国一",
-          "unit": "",
-          "label": "社科奖市场营销大赛"
+          "value": "2.5",
+          "unit": "吨",
+          "label": "每吨秸秆 CO₂ 减排"
         }
       ],
       "media": [
         {
-          "src": "/assets/projects/aijia-company-logo.jpg",
-          "caption": "艾佳纸业公司logo",
-          "alt": "艾佳纸业公司logo"
+          "src": "/assets/projects/jieneng-1.jpg",
+          "caption": "核心技术",
+          "alt": "核心技术"
         },
         {
-          "src": "/assets/projects/aijia-2.jpg",
-          "caption": "黄梅戏联名包装设计",
-          "alt": "黄梅戏联名包装设计"
+          "src": "/assets/projects/jieneng-2.jpg",
+          "caption": "竞品分析",
+          "alt": "竞品分析"
         },
         {
-          "src": "/assets/projects/aijia-3.jpg",
-          "caption": "女驸马活动海报设计",
-          "alt": "女驸马活动海报设计"
+          "src": "/assets/projects/jieneng-3.jpg",
+          "caption": "商业模式设计",
+          "alt": "商业模式设计"
         },
         {
-          "src": "/assets/projects/aijia-4.jpg",
-          "caption": "天仙配活动海报设计",
-          "alt": "天仙配活动海报设计"
-        },
-        {
-          "src": "/assets/projects/aijia-5.jpg",
-          "caption": "宣传海报设计",
-          "alt": "宣传海报设计"
+          "src": "/assets/projects/jieneng-4.jpg",
+          "caption": "碳化装置设计",
+          "alt": "碳化装置设计"
         }
       ],
       "plan": {
-        "href": "/docs/aijia-plan.pdf",
+        "href": "/docs/jieneng-plan.pdf",
         "label": "查看策划书",
-        "meta": "PDF · 营销策划案"
+        "meta": "PDF · 项目方案"
       },
-      "cover": "/assets/projects/aijia-card.jpg",
-      "logo": "/assets/projects/aijia-logo.png"
+      "deck": {
+        "href": "/docs/jieneng-ppt.pdf",
+        "label": "查看 PPT"
+      },
+      "cover": "/assets/projects/jieneng-card.jpg",
+      "logo": "/assets/projects/jieneng-logo.png"
     },
     {
       "id": "jiaozi",
@@ -609,83 +608,84 @@
       "logo": "/assets/projects/jiaozi-logo.png"
     },
     {
-      "id": "jieneng",
+      "id": "aijia",
       "index": "P.06",
-      "name": "秸能智变",
-      "nameEn": "STRAWGENIUS",
-      "subtitle": "秸秆快炭化与碳中和乡村一体化方案",
+      "name": "艾佳纸业",
+      "nameEn": "HUANGMEI × AIJIA",
+      "subtitle": "黄梅戏非遗 IP × 生活用纸的跨界营销策划",
       "role": "核心成员",
-      "period": "2026",
+      "period": "2025",
       "tags": [
-        "绿色科技",
-        "AI碳化",
-        "软硬一体"
+        "市场营销",
+        "非遗 IP",
+        "活动策划"
       ],
-      "lede": "把「烧不得、运不起」的秸秆，做成一套能开进田里的移动碳化 + 碳汇平台方案。",
+      "lede": "把非遗黄梅戏的文化势能，做成一套能落地执行的纸品跨界营销方案 —— 联名包装、商圈快闪、四幕广告片。",
       "blocks": [
         {
           "label": "背景",
-          "body": "我国年产秸秆约 8.65 亿吨，传统焚烧填埋造成严重大气污染与千亿级资源浪费；固定式碳化设备运输成本高、场景适配性差，难以覆盖分散耕地。伴随双碳战略推进、秸秆资源化利用率考核趋严及 CCER 碳汇市场重启，行业亟需「移动化 + 智能化 + 数字化」的高值化利用方案。"
+          "body": "艾佳纸业主打原生竹浆生活用纸，具备环保抑菌的产品优势，但面临品牌知名度不足、市场竞争同质化的困境。项目以黄梅戏非遗文化为核心切入点，通过文化赋能产品与全场景营销，打造差异化品牌心智，实现品牌提升与销量增长，同时助力传统文化活化。"
         },
         {
-          "label": "规划",
-          "body": "硬件端为移动式秸秆快炭化装置，搭载 YOLOv8 视觉算法自动识别 8 类秸秆并匹配差异化碳化参数，采用 PID 智能控温与微波热解工艺，能源利用率达 85%，PM2.5 排放降 90% 以上，模块化设计适配田间就地处理，运输成本降 60%—80%；软件端为 EcoStraw 碳汇平台，集成预约调度、碳汇核算与区块链溯源，配套多元盈利模式。"
+          "label": "策略",
+          "body": "通过 STP 战略锁定家庭、亲子为核心市场，职场女性、年轻情侣为重点拓展市场，定位「文化 + 环保」高品质纸品；依托《天仙配》《女驸马》《打猪草》等经典 IP，打造商超、校园、母婴分层主题活动，配套联名包装与两支主题广告，构建全渠道传播矩阵。"
         },
         {
-          "label": "成果",
-          "body": "秸秆识别准确率 ≥95%，生物炭产率稳定 25%—40%，单台小时处理量 500kg，单位能耗降至 90 元/吨，形成多项专利壁垒；与川辽两地 7 家农企、合作社达成合作，落地县域示范项目；获 4 项国家级、省级创新创业奖项，每吨秸秆实现 2.5 吨 CO₂ 当量减排。"
+          "label": "结果",
+          "body": "形成「非遗 IP + 快消品」完整营销体系，覆盖产品联名、场景活动、品牌传播全链路；预期实现总曝光超 1500 万次，核心活动首单转化率达 23%，既为企业打造差异化竞争优势，也为黄梅戏提供生活化传播路径。"
         }
       ],
       "metrics": [
         {
-          "value": "8.65",
-          "unit": "亿吨",
-          "label": "全国秸秆年产量"
+          "value": "1500",
+          "unit": "万+",
+          "label": "预期总曝光"
         },
         {
-          "value": "95",
-          "unit": "%+",
-          "label": "秸秆识别准确率"
+          "value": "23",
+          "unit": "%",
+          "label": "核心活动首单转化"
         },
         {
-          "value": "2.5",
-          "unit": "吨",
-          "label": "每吨秸秆 CO₂ 减排"
+          "value": "国一",
+          "unit": "",
+          "label": "社科奖市场营销大赛"
         }
       ],
       "media": [
         {
-          "src": "/assets/projects/jieneng-1.jpg",
-          "caption": "核心技术",
-          "alt": "核心技术"
+          "src": "/assets/projects/aijia-company-logo.jpg",
+          "caption": "艾佳纸业公司logo",
+          "alt": "艾佳纸业公司logo"
         },
         {
-          "src": "/assets/projects/jieneng-2.jpg",
-          "caption": "竞品分析",
-          "alt": "竞品分析"
+          "src": "/assets/projects/aijia-2.jpg",
+          "caption": "黄梅戏联名包装设计",
+          "alt": "黄梅戏联名包装设计"
         },
         {
-          "src": "/assets/projects/jieneng-3.jpg",
-          "caption": "商业模式设计",
-          "alt": "商业模式设计"
+          "src": "/assets/projects/aijia-3.jpg",
+          "caption": "女驸马活动海报设计",
+          "alt": "女驸马活动海报设计"
         },
         {
-          "src": "/assets/projects/jieneng-4.jpg",
-          "caption": "碳化装置设计",
-          "alt": "碳化装置设计"
+          "src": "/assets/projects/aijia-4.jpg",
+          "caption": "天仙配活动海报设计",
+          "alt": "天仙配活动海报设计"
+        },
+        {
+          "src": "/assets/projects/aijia-5.jpg",
+          "caption": "宣传海报设计",
+          "alt": "宣传海报设计"
         }
       ],
       "plan": {
-        "href": "/docs/jieneng-plan.pdf",
+        "href": "/docs/aijia-plan.pdf",
         "label": "查看策划书",
-        "meta": "PDF · 项目方案"
+        "meta": "PDF · 营销策划案"
       },
-      "deck": {
-        "href": "/docs/jieneng-ppt.pdf",
-        "label": "查看 PPT"
-      },
-      "cover": "/assets/projects/jieneng-card.jpg",
-      "logo": "/assets/projects/jieneng-logo.png"
+      "cover": "/assets/projects/aijia-card.jpg",
+      "logo": "/assets/projects/aijia-logo.png"
     }
   ],
   "beyond": [
@@ -743,5 +743,74 @@
     "kicker": "05 — 联系我",
     "title": "一起做些有意思、\n有价值的事",
     "note": "如果你在做传统产品、AI 产品，需要一位能从 0 到 1 推动落地的产品经理，欢迎随时找我聊聊。"
+  },
+  "sections": {
+    "about": {
+      "title": "关于我",
+      "en": "ABOUT",
+      "note": "一个相信「先跑起来」的产品经理：把不确定的问题拆成可验证的假设，再用原型、数据和用户对话把答案收敛出来。"
+    },
+    "coordinates": {
+      "title": "学习坐标",
+      "en": "COORDINATES",
+      "note": "两个校区、两条路径：一条把商业的基本盘摸清，一条把产品的经验带进医疗场景。"
+    },
+    "capability": {
+      "title": "个人优势",
+      "en": "STRENGTHS",
+      "note": "四件我反复练习的事，加上一套能把想法自己跑通的工具链。"
+    },
+    "experience": {
+      "title": "实习经历",
+      "en": "INTERNSHIP",
+      "note": "在一家 AI 健康方向的创业团队，完整参与一次产品迭代：从竞品判断、需求取舍，到原型、评审与验收复盘。"
+    },
+    "projects": {
+      "title": "项目经历",
+      "en": "PROJECTS",
+      "note": "三个 AI 项目，加营销策划、市场研究与绿色科技各一组。打开文件夹，逐个看。"
+    },
+    "beyond": {
+      "title": "兴趣爱好",
+      "en": "BEYOND THE SCREEN",
+      "note": "舞台上、镜头后、评论区里，也在练习同一件事：怎么让人愿意听你讲完一句话。"
+    },
+    "vibecoding": {
+      "title": "AI 编程",
+      "en": "VIBE CODING JOURNEY",
+      "note": "我不把 Vibe Coding 当成「让 AI 帮我写代码」，而把它当作一种产品验证方式。"
+    },
+    "contact": {
+      "title": "联系我",
+      "en": "CONTACT",
+      "note": ""
+    }
+  },
+  "vibe": {
+    "title": "AI 让想法，\n更快拥有可使用的形状。",
+    "titleEm": "可使用的形状",
+    "note": "先把问题想清楚，再尽快做出真实交互，让判断继续往下走，而不是只停在 PRD 里。",
+    "items": [
+      {
+        "no": "01",
+        "title": "从真实问题出发",
+        "body": "先确认谁真的会遇到，为什么现有方案没有解决。"
+      },
+      {
+        "no": "02",
+        "title": "把产品判断写清楚",
+        "body": "定义核心矛盾、用户任务、边界与最小可用链路。"
+      },
+      {
+        "no": "03",
+        "title": "和 AI 一起做出 MVP",
+        "body": "让交互尽早可用，让判断尽早接受真实体验检验。"
+      },
+      {
+        "no": "04",
+        "title": "在使用中继续改",
+        "body": "不是生成一次就结束，而是复盘问题，重写方案，反复自洽。"
+      }
+    ]
   }
 }

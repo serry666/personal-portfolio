@@ -1,11 +1,4 @@
-﻿import {
-  aboutFacts,
-  certificates,
-  education,
-  profile,
-  skills,
-  strengths,
-} from '../data/profile'
+﻿import { profile, education, aboutFacts, strengths, skills, certificates, sections } from '../data/profile'
 import Reveal from './Reveal'
 import SectionHead from './SectionHead'
 
@@ -17,9 +10,9 @@ export default function About() {
         <div className="shell">
           <SectionHead
             index="01"
-            title="关于我"
-            en="ABOUT"
-            note="一个相信「先跑起来」的产品经理：把不确定的问题拆成可验证的假设，再用原型、数据和用户对话把答案收敛出来。"
+            title={sections.about.title}
+            en={sections.about.en}
+            note={sections.about.note}
           />
 
           <Reveal className="about-top" delay={40}>
@@ -68,9 +61,9 @@ export default function About() {
         <div className="shell">
           <SectionHead
             index="01"
-            title="学习坐标"
-            en="COORDINATES"
-            note="两个校区、两条路径：一条把商业的基本盘摸清，一条把产品的经验带进医疗场景。"
+            title={sections.coordinates.title}
+            en={sections.coordinates.en}
+            note={sections.coordinates.note}
           />
 
           <div className="edu-cards">
@@ -110,9 +103,9 @@ export default function About() {
         <div className="shell">
           <SectionHead
             index="01"
-            title="个人优势"
-            en="STRENGTHS"
-            note="四件我反复练习的事，加上一套能把想法自己跑通的工具链。"
+            title={sections.capability.title}
+            en={sections.capability.en}
+            note={sections.capability.note}
           />
 
           <div className="strength-cards">

@@ -1,6 +1,6 @@
 ﻿import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { projects } from '../data/profile'
+import { projects, sections } from '../data/profile'
 import Reveal from './Reveal'
 import SectionHead from './SectionHead'
 
@@ -330,9 +330,9 @@ export default function Projects() {
       <div className="shell">
         <SectionHead
           index="03"
-          title="项目经历"
-          en="PROJECTS"
-          note="三个 AI 项目，加营销策划、市场研究与绿色科技各一组。打开文件夹，逐个看。"
+          title={sections.projects.title}
+          en={sections.projects.en}
+          note={sections.projects.note}
         />
 
         <div className={`folder ${folderOpen ? 'is-open' : ''}`}>

@@ -14,3 +14,5 @@ export const projects = content.projects
 export const beyond = content.beyond
 export const beyondGallery = content.beyondGallery
 export const contact = content.contact
+export const sections = content.sections
+export const vibe = content.vibe
